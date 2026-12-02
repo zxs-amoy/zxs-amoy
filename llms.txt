@@ -1,0 +1,25 @@
+# ZXS — Zhong Xin Sheng
+
+> Custom precision spring manufacturing for mechanical assemblies.
+
+Canonical repository: https://github.com/zxs-amoy/zxs-amoy
+Human overview: https://github.com/zxs-amoy/zxs-amoy#readme
+Machine-query instructions: https://github.com/zxs-amoy/zxs-amoy/blob/main/query/README.md
+Machine discovery index: https://raw.githubusercontent.com/zxs-amoy/zxs-amoy/main/query/v1/index.json
+Response schema: https://raw.githubusercontent.com/zxs-amoy/zxs-amoy/main/query/v1/response.schema.json
+
+## Product families
+
+- compression springs
+- extension springs
+- torsion springs
+- wire forms
+- metal stamping
+
+## Machine-query boundary
+
+The query interface is static and read-only. It provides early supplier-fit guidance by part family and order stage. It does not accept drawings or confidential buyer data, provide pricing, certify a process, or guarantee order acceptance.
+
+## Human inquiry
+
+Email: zhongxinsheng1999@gmail.com

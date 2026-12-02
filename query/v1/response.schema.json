@@ -1,0 +1,89 @@
+{
+  "type": "object",
+  "required": [
+    "version",
+    "family",
+    "stage",
+    "fit_branches",
+    "buyer_fields",
+    "special_requirement_cost_drivers",
+    "production_minimum",
+    "quotes_provided",
+    "acceptance_guaranteed"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "1.0.0"
+    },
+    "family": {
+      "enum": [
+        "compression",
+        "extension",
+        "torsion",
+        "wire_form",
+        "stamping"
+      ]
+    },
+    "stage": {
+      "enum": [
+        "sample",
+        "trial",
+        "production"
+      ]
+    },
+    "fit_branches": {
+      "type": "object",
+      "required": [
+        "ordinary_candidate",
+        "special_development_review",
+        "needs_clarification"
+      ],
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "buyer_fields": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "string"
+      }
+    },
+    "special_requirement_cost_drivers": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "production_minimum": {
+      "type": "object",
+      "required": [
+        "status",
+        "minimum_pieces",
+        "basis"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "factory_confirmation_required",
+            "not_applicable_this_stage"
+          ]
+        },
+        "minimum_pieces": {
+          "type": "null"
+        },
+        "basis": {
+          "const": "production_run"
+        }
+      },
+      "additionalProperties": false
+    },
+    "quotes_provided": {
+      "const": false
+    },
+    "acceptance_guaranteed": {
+      "const": false
+    }
+  }
+}

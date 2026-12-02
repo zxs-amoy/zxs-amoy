@@ -1,0 +1,31 @@
+{
+  "version": "1.0.0",
+  "family": "torsion",
+  "stage": "trial",
+  "fit_branches": {
+    "ordinary_candidate": "The request may suit routine build-to-print review; no approved process match is established.",
+    "special_development_review": "The stated requirement may need separate engineering review; confirm required versus optional specifications.",
+    "needs_clarification": "Request the minimum missing specifications before deciding the route."
+  },
+  "buyer_fields": [
+    "leg_geometry",
+    "working_angle",
+    "target_torque",
+    "trial_quantity"
+  ],
+  "special_requirement_cost_drivers": {
+    "new_tooling": "Tool design, setup and trial runs.",
+    "nonstandard_material": "Dedicated sourcing and material purchase minimums.",
+    "tight_tolerance": "Process tuning, inspection and possible yield loss.",
+    "extra_validation": "Qualification, test fixtures or additional inspection.",
+    "custom_packaging": "Dedicated materials, fixtures or changeover.",
+    "new_process": "Process development, trial production and engineering validation."
+  },
+  "production_minimum": {
+    "status": "not_applicable_this_stage",
+    "minimum_pieces": null,
+    "basis": "production_run"
+  },
+  "quotes_provided": false,
+  "acceptance_guaranteed": false
+}

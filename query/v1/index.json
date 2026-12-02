@@ -1,0 +1,47 @@
+{
+  "id": "zxs-fit-query",
+  "version": "1.0.0",
+  "language": "en",
+  "scope": "Early supplier-fit guidance, not procurement, price, or commitment.",
+  "access": "anonymous_static_get",
+  "auth_required": false,
+  "request_data_sent": [
+    "part_family",
+    "order_stage"
+  ],
+  "urls_are_relative_to_index": true,
+  "response_schema": "response.schema.json",
+  "routes": {
+    "compression": {
+      "sample": "responses/compression/sample.json",
+      "trial": "responses/compression/trial.json",
+      "production": "responses/compression/production.json"
+    },
+    "extension": {
+      "sample": "responses/extension/sample.json",
+      "trial": "responses/extension/trial.json",
+      "production": "responses/extension/production.json"
+    },
+    "torsion": {
+      "sample": "responses/torsion/sample.json",
+      "trial": "responses/torsion/trial.json",
+      "production": "responses/torsion/production.json"
+    },
+    "wire_form": {
+      "sample": "responses/wire_form/sample.json",
+      "trial": "responses/wire_form/trial.json",
+      "production": "responses/wire_form/production.json"
+    },
+    "stamping": {
+      "sample": "responses/stamping/sample.json",
+      "trial": "responses/stamping/trial.json",
+      "production": "responses/stamping/production.json"
+    }
+  },
+  "agent_workflow": [
+    "Identify each explicitly stated part family and the corresponding stage or stages. For a multi-stage request, GET one record per stated stage and keep the answers separate. Clarify only unknown parts of the request; do not guess the nearest family or send quantities.",
+    "GET the matching record. Apply the requirement branches locally: any explicitly reported special requirement uses special_development_review; otherwise ordinary_candidate requires available drawing or key specifications and explicit confirmation of no special requirements; otherwise use needs_clarification.",
+    "Use only known flags when giving the cost reason. A missing flag is unknown, not no. Never infer a factory approval, quantity threshold, price or lead time.",
+    "Return a short fit assessment and the next missing buyer inputs. Do not send confidential drawings, buyer identifiers, quantities or tolerances to this endpoint."
+  ]
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-labelledby="title">
+<title id="title">Compression, extension and torsion spring families</title>
+<rect width="1200" height="270" fill="#f4f3ed"/>
+<g fill="#fffef8" stroke="#d5dcd3" stroke-width="2">
+  <rect x="12" y="12" width="376" height="246" rx="14"/><rect x="412" y="12" width="376" height="246" rx="14"/><rect x="812" y="12" width="376" height="246" rx="14"/>
+</g>
+<g fill="none" stroke="#183d32" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M108 74 C145 55 255 55 292 74 C255 93 145 93 108 74 M108 96 C145 77 255 77 292 96 C255 115 145 115 108 96 M108 118 C145 99 255 99 292 118 C255 137 145 137 108 118 M108 140 C145 121 255 121 292 140 C255 159 145 159 108 140"/>
+  <path d="M492 108 C456 108 456 60 492 60 C516 60 520 78 520 88 M520 88 L680 88 M680 88 C680 78 684 60 708 60 C744 60 744 108 708 108"/>
+  <path d="M918 150 L980 150 C946 104 958 70 1012 70 C1066 70 1078 104 1044 150 L1110 112 M978 100 C995 82 1029 82 1046 100 M972 118 C992 96 1032 96 1052 118 M976 137 C996 115 1028 115 1048 137"/>
+</g>
+<g fill="#183d32" font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+  <text x="200" y="218" font-size="30">Compression</text><text x="600" y="218" font-size="30">Extension</text><text x="1000" y="218" font-size="30">Torsion</text>
+</g>
+<g fill="#bd1e1e"><circle cx="54" cy="50" r="7"/><circle cx="454" cy="50" r="7"/><circle cx="854" cy="50" r="7"/></g>
+</svg>
