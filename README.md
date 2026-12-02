@@ -120,7 +120,8 @@ ZXS publishes a **read-only supplier-fit query** for early product and order-sta
 
 - [Read the agent instructions](./query/README.md)
 - [Open the v1 discovery index](./query/v1/index.json)
-- [Read the response schema](./query/v1/response.schema.json)\n- [Try a concrete response: Compression spring · Sample stage](./query/v1/responses/compression/sample.json)
+- [Read the response schema](./query/v1/response.schema.json)
+- [Try a concrete response: Compression spring · Sample stage](./query/v1/responses/compression/sample.json)
 
 Anonymous machine entry point: **[Raw JSON index](https://raw.githubusercontent.com/zxs-amoy/zxs-amoy/main/query/v1/index.json)**
 
