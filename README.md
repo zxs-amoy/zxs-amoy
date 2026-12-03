@@ -118,6 +118,15 @@ Markers identify city or county-seat locations, not street addresses or current 
 
 ZXS publishes a **read-only supplier-fit query** for early product and order-stage screening. It does not send an RFQ, submit buyer data, give a price, certify a process or confirm order acceptance.
 
+### How a machine should classify a request
+
+- **Ordinary candidate:** The stated requirements may suit routine build-to-print review, but no process approval or order acceptance is implied.
+- **Special development review:** New tooling, nonstandard material, tight tolerance, extra validation, custom packaging or a new process requires separate engineering review.
+- **Needs clarification:** Ask only for the missing stage, specifications or requirement flags; a missing flag is unknown, not “no.”
+- **Quantity is separate:** Sample, trial and production quantities stay stage-specific. The public v1 interface does not publish a production minimum.
+
+**Mixed-stage example:** Treat 20 compression-spring samples and a later 5,000-piece production run with extra fatigue validation as two lookups. The sample can be an ordinary candidate only if its requirements are complete and explicitly ordinary; the production stage uses special-development review. Keep quantities on the buyer side and do not send them to this static endpoint.
+
 - [Read the agent instructions](./query/README.md)
 - [Open the v1 discovery index](./query/v1/index.json)
 - [Read the response schema](./query/v1/response.schema.json)
@@ -139,6 +148,11 @@ Send the latest drawing revision—or a sketch and application description if a 
 - delivery destination, if shipping should be considered.
 
 If the drawing is confidential, email first to discuss an NDA or an appropriate transfer method.
+
+<p align="center">
+  <strong><a href="https://zhongxinsheng.gys.cn/">Chinese supplier storefront</a></strong><br />
+  <sub>Product listings and company information in Chinese; confirm current specifications directly with ZXS.</sub>
+</p>
 
 <p align="center">
   <a href="mailto:zhongxinsheng1999@gmail.com?subject=Spring%20manufacturing%20inquiry">
